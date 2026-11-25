@@ -23,14 +23,14 @@
   "Ac6_im": "[+/- 5.89e-50]",
   "V_manifold_norm": "6.56e-42",
   "cascade": {
-   "emb4_3x3_norm": "6.61e-47",
-   "emb4_cond": "287.9",
+   "emb4_3x3_norm": "7.62e-47",
+   "emb4_cond": "237.9",
    "six_im_max": 0.0021852271469366665,
    "level3_norm": "2.54e-48",
    "level2_norm": "4.19e-50",
    "level1_norm": "0.00e+00"
   },
-  "seconds": 2.1
+  "seconds": 1.6
  },
  "CCK6(5)-s": {
   "name": "CCK6(5)-s",
@@ -56,13 +56,13 @@
   "Ac6_im": "[+/- 4.77e-50]",
   "V_manifold_norm": "1.51e-44",
   "cascade": {
-   "emb4_3x3_norm": "5.90e-47",
-   "emb4_cond": "3281.0",
+   "emb4_3x3_norm": "6.10e-47",
+   "emb4_cond": "935.3",
    "six_im_max": 0.22931340548852533,
    "level3_norm": "7.05e-49",
    "level2_norm": "2.95e-50",
    "level1_norm": "0.00e+00"
   },
-  "seconds": 2.0
+  "seconds": 1.6
  }
 }

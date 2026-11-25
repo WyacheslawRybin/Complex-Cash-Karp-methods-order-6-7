@@ -36,7 +36,7 @@ smallest error constant under max|coef| ≤ 5, and the -s pairs have the smalles
 |---|---|
 | `tableaux/` | the four pairs with 45 digits |
 | `code/verify/` | independent check of all theoretical results: rooted trees and order conditions (`rk_trees.py`), invariants (`verify_basic.py`), linear stability (`verify_stability.py`), the interval Krawczyk proofs of the theorem on the six-stage pairs and of their cascades in Arb ball arithmetic (`krawczyk_cck6.py`), ranks with singular-value gaps (`sv_gaps.py`), cascades (`cascade7.py`), variable-step runs (`adaptive_check.py`, also with the PI controller), measured error constants (`measure_check.py`) |
-| `code/extra/` | break-even ratio κ* (`kappa_cross.py`), ratio of the error estimate to the true local error (`est_ratio.py`), larger systems (`large.py`) |
+| `code/extra/` | break-even ratio κ* (`kappa_cross.py`), ratio of the error estimate to the true local error (`est_ratio.py`), larger systems (`large.py`), latency model of a parallel datapath (`latency.py`), distance of the complex stages to the branch cut (`branch.py`) |
 | `code/bench/` | C++ timing benchmark (`gen_coeffs.py` writes `coeffs.h`, `bench.cpp`, `build_bench.bat` for MSVC) |
 | `code/search_cck7s.py`, `code/make_cck7s.py` | search of CCK7-s(6) and its refinement to 100 digits |
 | `code/tables.py`, `code/make_appendix.py`, `code/figures.py` | all tables, the coefficient appendix and the figures of the paper |
@@ -63,6 +63,7 @@ python adaptive_check.py 8 pi # the same with the PI controller
 python measure_check.py cck7  # measured constants of CCK7, 45 digits, about 30 min
 cd ../extra
 python kappa_cross.py; python kappa_cross.py pi; python est_ratio.py; python large.py 8
+python latency.py; python branch.py 8
 cd ..
 python tables.py; python make_appendix.py; python figures.py
 ```

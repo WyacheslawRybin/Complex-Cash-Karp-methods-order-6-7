@@ -167,6 +167,7 @@ def t_invariants():
                      Ee=float(Ee) if Ee is not None else None, eff=eff, mc=float(mc))
             if k in basic:
                 r["gA"] = basic[k]["gamma_A"]
+                r["imc"] = basic[k]["max_im_c"]
                 r["unproj"] = basic[k]["unprojected_resid"]
             if k in sv:
                 r["dim"] = sv[k]["jacobian"]["dim"]
@@ -174,14 +175,14 @@ def t_invariants():
             NUM.setdefault("invariants", {})[k] = r
     L = ["\\begin{tabular}{lcccccccc}", "\\toprule",
          "tableau & $s$ & $s_{\\mathrm{eff}}$ & orders & $E_{p+1}$ & $E_{q+1}$ & $s_{\\mathrm{eff}}E_{p+1}^{1/p}$ "
-         "& $\\max|\\text{coef}|$ & $\\gamma_A$\\\\", "\\midrule"]
+         "& $\\max|\\text{coef}|$ & $\\max|\\Imag c_i|$\\\\", "\\midrule"]
     for gi, group in enumerate((T6, T7)):
         rs = [r for r in rows if r["k"] in group]
         effc = best([fx(r["eff"]) for r in rs], [r["eff"] for r in rs])
         mcc = best([fx(r["mc"]) for r in rs], [r["mc"] for r in rs])
         for r, ec, mcs in zip(rs, effc, mcc):
             L.append(f"{nm(PAIR_OF.get(r['k'], r['k']))} & {r['s']} & {r['se']} & {r['orders']} & {sci(r['E'])} & "
-                     f"{sci(r['Ee'])} & {ec} & {mcs} & {fx(r['gA'], 2) if 'gA' in r else '---'}\\\\")
+                     f"{sci(r['Ee'])} & {ec} & {mcs} & {fx(r['imc'], 3) if 'imc' in r else '---'}\\\\")
         if gi == 0:
             L.append("\\midrule")
     L += ["\\bottomrule", "\\end{tabular}"]
@@ -516,6 +517,59 @@ def t_svgaps():
     write("svgaps", L)
 
 
+def t_latency():
+    """latency model of the companion paper: kappa_lat and the cost of the best CCK pair relative to the best
+    real pair at 1e-8 for kappa = 1 and kappa = kappa_lat (nu = 1/4 and 1)"""
+    d = json.load(open(os.path.join(DATA, "latency.json")))
+    lab = dict(PLAB, Lorenz5="Lorenz, $T=5$", BRUSS2D="BRUSS-2D")
+    L = ["\\begin{tabular}{lccccc@{\\qquad}ccccc}", "\\toprule",
+         "& \\multicolumn{5}{c}{order six, $s=6$, $m=1$} & \\multicolumn{5}{c}{order seven, $s=8$, $m=3$}\\\\",
+         "\\cmidrule(lr){2-6}\\cmidrule(lr){7-11}",
+         "& \\multicolumn{2}{c}{$\\kappa_{\\mathrm{lat}}$} & \\multicolumn{3}{c}{cost ratio} & "
+         "\\multicolumn{2}{c}{$\\kappa_{\\mathrm{lat}}$} & \\multicolumn{3}{c}{cost ratio}\\\\",
+         "problem & $\\nu=\\tfrac14$ & $\\nu=1$ & $\\kappa=1$ & $\\nu=\\tfrac14$ & $\\nu=1$ & "
+         "$\\nu=\\tfrac14$ & $\\nu=1$ & $\\kappa=1$ & $\\nu=\\tfrac14$ & $\\nu=1$\\\\", "\\midrule"]
+
+    def cell(x):
+        return f"\\best{{${x:.2f}$}}" if x < 1 else f"${x:.2f}$"
+
+    for prob in d["6"]:
+        row = [lab.get(prob, prob)]
+        for o in ("6", "7"):
+            r = d[o][prob]
+            row += [f"${r['kappa_lat_nu0.25']:.2f}$", f"${r['kappa_lat_nu1']:.2f}$", cell(r["ratio_kappa1"]),
+                    cell(r["ratio_nu0.25"]), cell(r["ratio_nu1"])]
+        L.append(" & ".join(row) + "\\\\")
+    L += ["\\bottomrule", "\\end{tabular}"]
+    NUM["latency"] = d
+    write("latency", L)
+
+
+def t_branch():
+    """largest |Im Q|/|Re Q| of the stage positions over the accepted steps, all tolerances and tol <= 1e-6"""
+    d = json.load(open(os.path.join(DATA, "branch.json")))
+    probs = ["Kepler", "Arenstorf", "Pleiades", "OuterSolar"]
+    plab = {"Kepler": "Kepler", "Arenstorf": "Arenstorf", "Pleiades": "Pleiades", "OuterSolar": "outer solar"}
+    L = ["\\begin{tabular}{l" + "cc" * len(probs) + "}", "\\toprule",
+         "& " + " & ".join(f"\\multicolumn{{2}}{{c}}{{{plab[p]}}}" for p in probs) + "\\\\",
+         "pair & " + " & ".join("all & $\\le10^{-6}$" for _ in probs) + "\\\\", "\\midrule"]
+    out = {}
+    for k in ["CCK6(5)", "CCK6(5)-s", "CRK6(4)", "CCK7(6)", "CCK7-s(6)", "CRK7(5)"]:
+        cells = []
+        for p in probs:
+            rows = d[k][p]
+            a = max(r["eta"] for r in rows)
+            b = max([r["eta"] for r in rows if r["tol"] <= 1.01e-6] or [float("nan")])
+            out.setdefault(k, {})[p] = dict(all=a, tol6=b)
+            cells += [f"${a:.2f}$", f"${b:.3f}$"]
+        L.append(f"{nm(k)} & " + " & ".join(cells) + "\\\\")
+        if k == "CRK6(4)":
+            L.append("\\midrule")
+    L += ["\\bottomrule", "\\end{tabular}"]
+    NUM["branch"] = out
+    write("branch", L)
+
+
 def main():
     t_invariants()
     t_pairs()
@@ -530,6 +584,9 @@ def main():
     t_cpu()
     t_measured()
     t_svgaps()
+    t_latency()
+    if os.path.exists(os.path.join(DATA, "branch.json")):
+        t_branch()
     NUM["krawczyk"] = json.load(open(os.path.join(DATA, "verify", "krawczyk_cck6.json")))
     NUM["basic"] = json.load(open(os.path.join(DATA, "verify", "basic.json")))
     json.dump(NUM, open(os.path.join(DATA, "numbers.json"), "w"), indent=1, default=str)
