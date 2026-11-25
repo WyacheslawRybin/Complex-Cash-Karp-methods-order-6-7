@@ -1,0 +1,22 @@
+order 6 done in 37s
+  exponential    CCK6(5)=80  CCK6(5)-s=135  CRK6(4)=78  RK6-opt(4)=78  DP6(5)=99  Verner6(5)=119  Vern6(5)=101
+  nonautonomous  CCK6(5)=364  CCK6(5)-s=433  CRK6(4)=368  RK6-opt(4)=508  DP6(5)=518  Verner6(5)=593  Vern6(5)=437
+  VanderPol      CCK6(5)=351  CCK6(5)-s=400  CRK6(4)=275  RK6-opt(4)=348  DP6(5)=465  Verner6(5)=486  Vern6(5)=325
+  Rossler        CCK6(5)=348  CCK6(5)-s=330  CRK6(4)=347  RK6-opt(4)=305  DP6(5)=320  Verner6(5)=337  Vern6(5)=224
+  Bouali         CCK6(5)=1036  CCK6(5)-s=1008  CRK6(4)=831  RK6-opt(4)=821  DP6(5)=638  Verner6(5)=761  Vern6(5)=733
+  Lorenz5        CCK6(5)=5535  CCK6(5)-s=4829  CRK6(4)=5511  RK6-opt(4)=5075  DP6(5)=6548  Verner6(5)=6914  Vern6(5)=4696
+  Kepler         CCK6(5)=2433  CCK6(5)-s=2841  CRK6(4)=2184  RK6-opt(4)=3055  DP6(5)=3011  Verner6(5)=3086  Vern6(5)=2345
+  RigidBody      CCK6(5)=457  CCK6(5)-s=493  CRK6(4)=529  RK6-opt(4)=450  DP6(5)=619  Verner6(5)=705  Vern6(5)=484
+  Brusselator    CCK6(5)=1199  CCK6(5)-s=2236  CRK6(4)=1671  RK6-opt(4)=1452  DP6(5)=1604  Verner6(5)=1822  Vern6(5)=1517
+  Arenstorf      CCK6(5)=8297  CCK6(5)-s=9577  CRK6(4)=5728  RK6-opt(4)=8916  DP6(5)=7381  Verner6(5)=6839  Vern6(5)=4779
+order 7 done in 49s
+  exponential    CCK7(6)=65  CCK7-s(6)=86  CRK7(5)=65  Verner7(6)=138  Vern7=116
+  nonautonomous  CCK7(6)=222  CCK7-s(6)=263  CRK7(5)=269  Verner7(6)=470  Vern7=304
+  VanderPol      CCK7(6)=290  CCK7-s(6)=309  CRK7(5)=243  Verner7(6)=400  Vern7=359
+  Rossler        CCK7(6)=221  CCK7-s(6)=225  CRK7(5)=242  Verner7(6)=245  Vern7=164
+  Bouali         CCK7(6)=666  CCK7-s(6)=661  CRK7(5)=596  Verner7(6)=921  Vern7=770
+  Lorenz5        CCK7(6)=3214  CCK7-s(6)=3336  CRK7(5)=3556  Verner7(6)=5008  Vern7=2868
+  Kepler         CCK7(6)=1353  CCK7-s(6)=2046  CRK7(5)=1752  Verner7(6)=2771  Vern7=1846
+  RigidBody      CCK7(6)=383  CCK7-s(6)=380  CRK7(5)=354  Verner7(6)=643  Vern7=488
+  Brusselator    CCK7(6)=1321  CCK7-s(6)=1263  CRK7(5)=815  Verner7(6)=2047  Vern7=1636
+  Arenstorf      CCK7(6)=3359  CCK7-s(6)=3911  CRK7(5)=3706  Verner7(6)=6794  Vern7=5137

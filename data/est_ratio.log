@@ -1,0 +1,92 @@
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+6 CCK6(5) Rossler {'0.0001': 5.34, '1e-06': 11.07, '1e-08': 21.68, '1e-10': 44.24}
+6 CCK6(5) VanderPol {'0.0001': 12.85, '1e-06': 27.2, '1e-08': 52.82, '1e-10': 117.2}
+6 CCK6(5)-s VanderPol {'0.0001': 5.83, '1e-06': 11.65, '1e-08': 20.63, '1e-10': 46.17}
+6 CCK6(5)-s Rossler {'0.0001': 5.24, '1e-06': 10.78, '1e-08': 20.27, '1e-10': 41.35}
+6 CRK6(4) Rossler {'0.0001': 2.18, '1e-06': 10.37, '1e-08': 54.2, '1e-10': 303.72}
+6 CRK6(4) VanderPol {'0.0001': 11.6, '1e-06': 59.11, '1e-08': 377.46, '1e-10': 2218.54}
+6 RK6-opt(4) VanderPol {'0.0001': 15.27, '1e-06': 84.81, '1e-08': 455.99, '1e-10': 2632.67}
+6 CCK6(5)-s Kepler {'0.0001': 4.59, '1e-06': 7.85, '1e-08': 15.04, '1e-10': 30.63}
+6 CCK6(5) Kepler {'0.0001': 7.43, '1e-06': 15.78, '1e-08': 32.65, '1e-10': 70.0}
+6 CCK6(5) Brusselator {'0.0001': 8.98, '1e-06': 20.48, '1e-08': 42.76, '1e-10': 93.51}
+6 CCK6(5)-s Brusselator {'0.0001': 3.07, '1e-06': 6.93, '1e-08': 14.54, '1e-10': 31.77}
+6 RK6-opt(4) Rossler {'0.0001': 3.71, '1e-06': 35.02, '1e-08': 195.47, '1e-10': 781.3}
+6 DP6(5) VanderPol {'0.0001': 1.67, '1e-06': 2.02, '1e-08': 4.01, '1e-10': 7.64}
+6 CCK6(5)-s Lorenz5 {'0.0001': 5.29, '1e-06': 10.08, '1e-08': 21.05, '1e-10': 44.83}
+6 CCK6(5) Lorenz5 {'0.0001': 10.32, '1e-06': 26.18, '1e-08': 63.73, '1e-10': 146.2}
+6 CRK6(4) Kepler {'0.0001': 8.32, '1e-06': 38.79, '1e-08': 217.9, '1e-10': 1375.2}
+6 DP6(5) Rossler {'0.0001': 0.93, '1e-06': 1.65, '1e-08': 4.61, '1e-10': 10.19}
+6 CRK6(4) Brusselator {'0.0001': 10.67, '1e-06': 51.43, '1e-08': 260.63, '1e-10': 1554.36}
+6 Verner6(5) Rossler {'0.0001': 6.65, '1e-06': 7.5, '1e-08': 17.25, '1e-10': 37.39}
+6 Verner6(5) VanderPol {'0.0001': 10.7, '1e-06': 29.69, '1e-08': 61.77, '1e-10': 135.36}
+6 CRK6(4) Lorenz5 {'0.0001': 4.5, '1e-06': 27.26, '1e-08': 194.73, '1e-10': 1280.93}
+6 DP6(5) Kepler {'0.0001': 1.55, '1e-06': 2.99, '1e-08': 5.3, '1e-10': 10.23}
+6 RK6-opt(4) Brusselator {'0.0001': 20.86, '1e-06': 103.08, '1e-08': 534.45, '1e-10': 3043.12}
+6 RK6-opt(4) Kepler {'0.0001': 24.95, '1e-06': 110.3, '1e-08': 585.51, '1e-10': 3362.51}
+6 DP6(5) Brusselator {'0.0001': 1.54, '1e-06': 3.56, '1e-08': 8.52, '1e-10': 16.54}
+6 Vern6(5) VanderPol {'0.0001': 14.87, '1e-06': 139.46, '1e-08': 449.05, '1e-10': 1825.92}
+6 Vern6(5) Rossler {'0.0001': 3.77, '1e-06': 10.61, '1e-08': 36.76, '1e-10': 151.0}
+6 DP6(5) Lorenz5 {'0.0001': 0.87, '1e-06': 1.81, '1e-08': 3.36, '1e-10': 6.78}
+7 CCK7(6) VanderPol {'0.0001': 4.06, '1e-06': 16.74, '1e-08': 72.93, '1e-10': 169.9}
+6 Verner6(5) Kepler {'0.0001': 7.97, '1e-06': 15.8, '1e-08': 31.32, '1e-10': 65.99}
+7 CCK7(6) Rossler {'0.0001': 6.49, '1e-06': 11.15, '1e-08': 20.16, '1e-10': 39.52}
+6 Verner6(5) Brusselator {'0.0001': 7.91, '1e-06': 26.92, '1e-08': 59.22, '1e-10': 128.11}
+6 RK6-opt(4) Lorenz5 {'0.0001': 16.96, '1e-06': 128.75, '1e-08': 877.69, '1e-10': 5681.62}
+7 CCK7-s(6) VanderPol {'0.0001': 17.66, '1e-06': 27.72, '1e-08': 48.23, '1e-10': 88.27}
+7 CCK7-s(6) Rossler {'0.0001': 10.98, '1e-06': 12.18, '1e-08': 20.94, '1e-10': 31.93}
+6 Vern6(5) Kepler {'0.0001': 9.71, '1e-06': 35.39, '1e-08': 144.93, '1e-10': 682.26}
+6 Verner6(5) Lorenz5 {'0.0001': 9.07, '1e-06': 18.41, '1e-08': 39.65, '1e-10': 84.58}
+6 Vern6(5) Brusselator {'0.0001': 14.44, '1e-06': 51.68, '1e-08': 217.66, '1e-10': 1052.7}
+7 CCK7(6) Kepler {'0.0001': 5.76, '1e-06': 11.4, '1e-08': 21.26, '1e-10': 41.02}
+7 CRK7(5) Rossler {'0.0001': 1.18, '1e-06': 4.34, '1e-08': 13.75, '1e-10': 57.92}
+7 CRK7(5) VanderPol {'0.0001': 9.32, '1e-06': 28.44, '1e-08': 99.31, '1e-10': 410.84}
+7 CCK7(6) Brusselator {'0.0001': 3.08, '1e-06': 7.47, '1e-08': 22.03, '1e-10': 56.68}
+6 Vern6(5) Lorenz5 {'0.0001': 9.48, '1e-06': 33.48, '1e-08': 155.06, '1e-10': 814.8}
+7 CCK7-s(6) Kepler {'0.0001': 11.03, '1e-06': 21.26, '1e-08': 38.87, '1e-10': 74.12}
+7 Verner7(6) VanderPol {'0.0001': 1.88, '1e-06': 6.22, '1e-08': 14.96, '1e-10': 43.8}
+7 Verner7(6) Rossler {'0.0001': 2.76, '1e-06': 3.88, '1e-08': 5.73, '1e-10': 6.65}
+7 CCK7-s(6) Brusselator {'0.0001': 16.92, '1e-06': 30.59, '1e-08': 51.37, '1e-10': 91.33}
+7 CCK7(6) Lorenz5 {'0.0001': 6.35, '1e-06': 21.12, '1e-08': 50.48, '1e-10': 129.95}
+7 Vern7 VanderPol {'0.0001': 9.89, '1e-06': 26.9, '1e-08': 63.41, '1e-10': 118.65}
+7 CCK7-s(6) Lorenz5 {'0.0001': 12.08, '1e-06': 23.12, '1e-08': 43.73, '1e-10': 87.12}
+7 Vern7 Rossler {'0.0001': 8.37, '1e-06': 11.57, '1e-08': 14.87, '1e-10': 26.84}
+7 CRK7(5) Kepler {'0.0001': 7.62, '1e-06': 31.36, '1e-08': 118.67, '1e-10': 492.44}
+7 CRK7(5) Brusselator {'0.0001': 5.6, '1e-06': 22.84, '1e-08': 85.21, '1e-10': 368.31}
+7 Verner7(6) Kepler {'0.0001': 1.58, '1e-06': 3.09, '1e-08': 6.01, '1e-10': 12.16}
+7 Verner7(6) Brusselator {'0.0001': 1.16, '1e-06': 2.02, '1e-08': 6.43, '1e-10': 19.56}
+7 CRK7(5) Lorenz5 {'0.0001': 3.28, '1e-06': 15.24, '1e-08': 65.71, '1e-10': 305.37}
+7 Verner7(6) Lorenz5 {'0.0001': 1.49, '1e-06': 3.67, '1e-08': 11.46, '1e-10': 29.96}
+7 Vern7 Kepler {'0.0001': 16.33, '1e-06': 65.25, '1e-08': 191.54, '1e-10': 364.45}
+7 Vern7 Brusselator {'0.0001': 7.12, '1e-06': 12.58, '1e-08': 38.93, '1e-10': 97.11}
+7 Vern7 Lorenz5 {'0.0001': 11.43, '1e-06': 31.67, '1e-08': 68.04, '1e-10': 151.88}
+CCK6(5)      0.0001: 8.61  1e-06: 19.1  1e-08: 40  1e-10: 86.9
+CCK6(5)-s    0.0001: 4.69  1e-06: 9.28  1e-08: 18.1  1e-10: 38.4
+CRK6(4)      0.0001: 6.32  1e-06: 32  1e-08: 187  1e-10: 1.13e+03
+RK6-opt(4)   0.0001: 13.8  1e-06: 84.7  1e-08: 476  1e-10: 2.6e+03
+DP6(5)       0.0001: 1.26  1e-06: 2.3  1e-08: 4.89  1e-10: 9.78
+Verner6(5)   0.0001: 8.35  1e-06: 17.7  1e-08: 37.9  1e-10: 81.6
+Vern6(5)     0.0001: 9.43  1e-06: 39  1e-08: 152  1e-10: 694
+CCK7(6)      0.0001: 4.95  1e-06: 12.7  1e-08: 32.2  1e-10: 72.7
+CCK7-s(6)    0.0001: 13.4  1e-06: 21.9  1e-08: 38.8  1e-10: 69.8
+CRK7(5)      0.0001: 4.34  1e-06: 16.8  1e-08: 61.9  1e-10: 265
+Verner7(6)   0.0001: 1.7  1e-06: 3.54  1e-08: 8.24  1e-10: 18.3
+Vern7        0.0001: 10.2  1e-06: 24.1  1e-08: 54.4  1e-10: 111

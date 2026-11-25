@@ -1,0 +1,114 @@
+{
+ "CCK6(5)": {
+  "name": "CCK6(5)",
+  "unknowns": 50,
+  "conditions": 54,
+  "resid_refined": "8.93e-102",
+  "shift": "1.45e-45",
+  "jacobian": {
+   "rank": 46,
+   "sigma_r": "9.44e-6",
+   "sigma_r+1": "6.63e-103",
+   "dim": 4
+  },
+  "span_phi_rho<=p-1": {
+   "rank": 10,
+   "sigma_r": "0.00224",
+   "sigma_r+1": "1.43e-103"
+  },
+  "M5": {
+   "rank": 10,
+   "sigma_r": "0.00224",
+   "sigma_r+1": "5.08e-103"
+  },
+  "jacobian_level6": {
+   "rank": 37,
+   "sigma_r": "4.4e-8",
+   "sigma_r+1": "-"
+  },
+  "c_last_im": "-9.88e-102",
+  "seconds": 33.4
+ },
+ "CCK6(5)-s": {
+  "name": "CCK6(5)-s",
+  "unknowns": 50,
+  "conditions": 54,
+  "resid_refined": "3.57e-102",
+  "shift": "5.15e-46",
+  "jacobian": {
+   "rank": 46,
+   "sigma_r": "4.2e-5",
+   "sigma_r+1": "4.28e-103",
+   "dim": 4
+  },
+  "span_phi_rho<=p-1": {
+   "rank": 10,
+   "sigma_r": "0.004",
+   "sigma_r+1": "4.58e-103"
+  },
+  "M5": {
+   "rank": 10,
+   "sigma_r": "0.004",
+   "sigma_r+1": "8.2e-103"
+  },
+  "jacobian_level6": {
+   "rank": 37,
+   "sigma_r": "8.39e-6",
+   "sigma_r+1": "-"
+  },
+  "c_last_im": "6.03e-102",
+  "seconds": 92.6
+ },
+ "CCK7(6)": {
+  "name": "CCK7(6)",
+  "unknowns": 84,
+  "conditions": 122,
+  "resid_refined": "2.5e-101",
+  "shift": "4.57e-45",
+  "jacobian": {
+   "rank": 70,
+   "sigma_r": "2.27e-8",
+   "sigma_r+1": "1.74e-102",
+   "dim": 14
+  },
+  "span_phi_rho<=p-1": {
+   "rank": 12,
+   "sigma_r": "2.17e-5",
+   "sigma_r+1": "2.24e-103"
+  },
+  "c_last_im": "7.53e-101",
+  "real_rows_max_im": "6.43e-101",
+  "stage_order2_resid_i>=3": "1.53e-100",
+  "b2_both_levels": [
+   "6.12e-99",
+   "7.08e-99"
+  ],
+  "seconds": 186.6
+ },
+ "CCK7-s(6)": {
+  "name": "CCK7-s(6)",
+  "unknowns": 84,
+  "conditions": 122,
+  "resid_refined": "7.14e-102",
+  "shift": "5.58e-61",
+  "jacobian": {
+   "rank": 70,
+   "sigma_r": "2.31e-6",
+   "sigma_r+1": "7.91e-103",
+   "dim": 14
+  },
+  "span_phi_rho<=p-1": {
+   "rank": 12,
+   "sigma_r": "0.000303",
+   "sigma_r+1": "6.94e-103"
+  },
+  "c_last_im": "1.65e-99",
+  "real_rows_max_im": "4.37e-100",
+  "stage_order2_resid_i>=3": "3.09e-100",
+  "b2_both_levels": [
+   "4.93e-100",
+   "7.48e-100"
+  ],
+  "seconds": 69.1
+ }
+}

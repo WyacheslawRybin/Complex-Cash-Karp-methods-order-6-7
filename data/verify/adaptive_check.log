@@ -1,0 +1,26 @@
+order 6 done in 24s
+  exponential    CCK6(5)=87  CCK6(5)-s=139  CRK6(4)=86  RK6-opt(4)=81  DP6(5)=102  Verner6(5)=125  Vern6(5)=102
+  nonautonomous  CCK6(5)=372  CCK6(5)-s=359  CRK6(4)=374  RK6-opt(4)=704  DP6(5)=596  Verner6(5)=599  Vern6(5)=516
+  VanderPol      CCK6(5)=353  CCK6(5)-s=418  CRK6(4)=318  RK6-opt(4)=433  DP6(5)=426  Verner6(5)=533  Vern6(5)=394
+  Rossler        CCK6(5)=350  CCK6(5)-s=341  CRK6(4)=344  RK6-opt(4)=283  DP6(5)=306  Verner6(5)=345  Vern6(5)=233
+  Bouali         CCK6(5)=996  CCK6(5)-s=1166  CRK6(4)=707  RK6-opt(4)=711  DP6(5)=1112  Verner6(5)=1028  Vern6(5)=838
+  Lorenz5        CCK6(5)=5262  CCK6(5)-s=4993  CRK6(4)=5225  RK6-opt(4)=4789  DP6(5)=6571  Verner6(5)=6531  Vern6(5)=4450
+  Kepler         CCK6(5)=2730  CCK6(5)-s=2241  CRK6(4)=2085  RK6-opt(4)=2237  DP6(5)=2341  Verner6(5)=2745  Vern6(5)=2242
+  RigidBody      CCK6(5)=413  CCK6(5)-s=563  CRK6(4)=497  RK6-opt(4)=458  DP6(5)=663  Verner6(5)=684  Vern6(5)=573
+  Brusselator    CCK6(5)=1453  CCK6(5)-s=2110  CRK6(4)=1524  RK6-opt(4)=1385  DP6(5)=1521  Verner6(5)=1755  Vern6(5)=1390
+  Arenstorf      CCK6(5)=7068  CCK6(5)-s=8851  CRK6(4)=5103  RK6-opt(4)=9436  DP6(5)=9294  Verner6(5)=8707  Vern6(5)=5372
+D:\HDD\Науко\2026\Complex Methods\Paper order 7-8\code\problems.py:110: RuntimeWarning: overflow encountered in scalar power
+  f_np=lambda t, y: np.array([1 + y[0] ** 2 * y[1] - 4 * y[0], 3 * y[0] - y[0] ** 2 * y[1]]),
+D:\HDD\Науко\2026\Complex Methods\Paper order 7-8\code\problems.py:110: RuntimeWarning: invalid value encountered in scalar power
+  f_np=lambda t, y: np.array([1 + y[0] ** 2 * y[1] - 4 * y[0], 3 * y[0] - y[0] ** 2 * y[1]]),
+order 7 done in 42s
+  exponential    CCK7(6)=66  CCK7-s(6)=90  CRK7(5)=67  Verner7(6)=152  Vern7=113
+  nonautonomous  CCK7(6)=246  CCK7-s(6)=296  CRK7(5)=299  Verner7(6)=520  Vern7=429
+  VanderPol      CCK7(6)=293  CCK7-s(6)=320  CRK7(5)=253  Verner7(6)=409  Vern7=363
+  Rossler        CCK7(6)=209  CCK7-s(6)=232  CRK7(5)=243  Verner7(6)=247  Vern7=214
+  Bouali         CCK7(6)=642  CCK7-s(6)=732  CRK7(5)=651  Verner7(6)=910  Vern7=758
+  Lorenz5        CCK7(6)=2778  CCK7-s(6)=3338  CRK7(5)=3297  Verner7(6)=5050  Vern7=2757
+  Kepler         CCK7(6)=1612  CCK7-s(6)=1960  CRK7(5)=1563  Verner7(6)=2553  Vern7=1929
+  RigidBody      CCK7(6)=406  CCK7-s(6)=407  CRK7(5)=370  Verner7(6)=726  Vern7=564
+  Brusselator    CCK7(6)=1244  CCK7-s(6)=1259  CRK7(5)=1030  Verner7(6)=1883  Vern7=1586
+  Arenstorf      CCK7(6)=3233  CCK7-s(6)=3904  CRK7(5)=3539  Verner7(6)=6955  Vern7=5208

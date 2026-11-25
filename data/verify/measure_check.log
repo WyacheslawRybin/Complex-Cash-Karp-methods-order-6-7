@@ -1,0 +1,13 @@
+CCK6(5)-s|quadratic C=0.0003272 conv order 6.048
+CCK6(5)-s|Lorenz05 C=2.575e+05 conv order 6.012
+CCK6(5)|exponential C=0.001891 conv order 5.946
+CCK6(5)-s|VanderPol C=0.1839 conv order 6.032
+CCK6(5)|Lorenz05 C=4.508e+04 conv order 6.019
+CCK7(6)|quadratic C=2.808e-06 conv order 6.957
+CCK6(5)|quadratic C=5.895e-06 conv order 6.146
+CCK6(5)|VanderPol C=0.07827 conv order 6.057
+CCK7(6)|exponential C=0.0003005 conv order 6.786
+CCK7(6)|Lorenz05 C=1.071e+04 conv order 7.011
+CCK6(5)|Rossler C=0.01169 conv order 6.067
+CCK7(6)|VanderPol C=0.004145 conv order 6.974
+CCK6(5)|RigidBody C=0.0002281 conv order 5.956

@@ -1,0 +1,102 @@
+C:\Users\Vyacheslav\AppData\Local\Programs\Python\Python312\Lib\site-packages\scipy\integrate\_ivp\rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+[   32s] BRUSS2D    CCK7(6)    
+[   34s] BRUSS2D    DP6(5)     
+[   48s] BRUSS2D    Vern6(5)   
+[   53s] BRUSS2D    Verner6(5) 
+[   59s] BRUSS2D    CCK6(5)-s  
+[   61s] BRUSS2D    CCK6(5)    
+[   94s] BRUSS2D    RK6-opt(4) 
+[   97s] BRUSS2D    Verner7(6) 
+[  106s] BRUSS2D    CCK7-s(6)  
+[  110s] BRUSS2D    Vern7      
+[  117s] BRUSS2D    CRK7(5)    
+[  121s] Pleiades   DP6(5)     
+[  121s] Pleiades   CCK6(5)-s  
+[  123s] Pleiades   CCK6(5)    
+[  126s] Pleiades   Verner6(5) 
+[  128s] Pleiades   CCK7(6)    
+[  129s] Pleiades   CCK7-s(6)  
+[  132s] Pleiades   RK6-opt(4) 
+[  132s] BRUSS2D    CRK6(4)    
+[  132s] Pleiades   CRK7(5)    
+[  132s] Pleiades   Vern6(5)   
+[  135s] Pleiades   Verner7(6) 
+[  136s] Pleiades   CRK6(4)    
+[  137s] Pleiades   Vern7      
+[  178s] OuterSolar CCK7(6)    
+[  199s] OuterSolar DP6(5)     
+[  208s] OuterSolar Vern6(5)   
+[  213s] OuterSolar CCK6(5)    
+[  222s] OuterSolar Verner6(5) 
+[  232s] OuterSolar CCK7-s(6)  
+[  233s] Lorenz96   CCK6(5)    
+[  242s] Lorenz96   CCK6(5)-s  
+[  243s] OuterSolar CCK6(5)-s  
+[  248s] Lorenz96   DP6(5)     
+[  251s] Lorenz96   CRK6(4)    
+[  255s] OuterSolar CRK7(5)    
+[  256s] Lorenz96   RK6-opt(4) 
+[  257s] Lorenz96   Verner6(5) 
+[  259s] Lorenz96   Vern6(5)   
+[  261s] OuterSolar Vern7      
+[  261s] Lorenz96   CCK7(6)    
+[  264s] Lorenz96   CCK7-s(6)  
+[  265s] Lorenz96   Verner7(6) 
+[  265s] Lorenz96   CRK7(5)    
+[  266s] Lorenz96   Vern7      
+[  269s] OuterSolar RK6-opt(4) 
+[  269s] OuterSolar Verner7(6) 
+[  290s] OuterSolar CRK6(4)    
+BRUSS2D
+   CCK6(5)          1494       3133       6733
+   CCK6(5)-s        1982       4268       9184
+   CRK6(4)          1324       2795       6081
+   RK6-opt(4)       1356       2730       5334
+   DP6(5)           1231       2766       6102
+   Verner6(5)       1860       3011       5473
+   Vern6(5)         1624       2304       5274
+   CCK7(6)          1359       2472       4310
+   CCK7-s(6)         948       1661       2916
+   CRK7(5)          1039       1842       3366
+   Verner7(6)       2489       3697       5679
+   Vern7            1839       3171       5353
+Pleiades
+   CCK6(5)          2713       4924      10038
+   CCK6(5)-s        3008       6067      12575
+   CRK6(4)          2527       4860      10673
+   RK6-opt(4)       3390       6088      12962
+   DP6(5)           3310       5694      12078
+   Verner6(5)       3461       6144      13109
+   Vern6(5)         2915       4164      35898
+   CCK7(6)          1783       3197       5338
+   CCK7-s(6)        2294       3727       6637
+   CRK7(5)          1954       3285       5389
+   Verner7(6)       2978       4826       8546
+   Vern7            2186       3774       6803
+OuterSolar
+   CCK6(5)         40927      79767        inf
+   CCK6(5)-s       38417      74533     115898
+   CRK6(4)         24806      50250        inf
+   RK6-opt(4)      31771      63700        inf
+   DP6(5)          29953      58218        inf
+   Verner6(5)      35126      69209        inf
+   Vern6(5)        22618        inf        inf
+   CCK7(6)         21859      42867        inf
+   CCK7-s(6)       30785      59172        inf
+   CRK7(5)         23006      44459        inf
+   Verner7(6)      38177      73247        inf
+   Vern7           20900      40671      72278
+Lorenz96
+   CCK6(5)           617       1356       2944
+   CCK6(5)-s         633       1367       2951
+   CRK6(4)           641       1397       3020
+   RK6-opt(4)        518       1051       2185
+   DP6(5)            567       1084       2072
+   Verner6(5)        742       1597       3439
+   Vern6(5)          495        906       2099
+   CCK7(6)           344        737       1446
+   CCK7-s(6)         465        895       1720
+   CRK7(5)           447        861       1647
+   Verner7(6)        622       1102       1974
+   Vern7             378        731       1519
