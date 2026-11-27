@@ -12,7 +12,7 @@ import mpmath as mp
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rk_trees import BY_ORDER, gamma, norm2, trees_upto  # noqa: E402
-from load import ROOT, load_json, load_tex_blocks  # noqa: E402
+from load import ROOT, TEX, load_json, load_tex_blocks  # noqa: E402
 
 mp.mp.dps = 60
 NAMES = ["CCK6(5)", "CCK6(5)-s", "CCK7(6)", "CCK7-s(6)", "CRK6-opt", "CRK7-opt"]
@@ -144,7 +144,8 @@ def tex_check(blocks, name):
 
 
 def main():
-    blocks = load_tex_blocks()
+    # printed digits of the appendix: checked only in the working folder (the repository keeps no LaTeX)
+    blocks = load_tex_blocks() if os.path.exists(TEX) else None
     res = {}
     for n in NAMES:
         T = load_json(n)
@@ -152,7 +153,8 @@ def main():
         p = T.levels[0][1]
         cost = T.s
         r["s_eff_E^(1/p)"] = f(cost * mp.mpf(r["levels"][0]["E_p+1"]) ** (mp.mpf(1) / p), 5)
-        r["printed"] = tex_check(blocks, n)
+        if blocks is not None:
+            r["printed"] = tex_check(blocks, n)
         res[n] = r
         print("==", n)
         for k, v in r.items():

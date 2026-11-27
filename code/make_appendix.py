@@ -1,7 +1,7 @@
 """Appendix with the coefficients of CCK6-opt(5), CCK6-s(5), CCK7-opt(6), CCK7-s(6) and the weights of the
 lower levels of their cascades (minimum-norm weights from code/verify/cascade7.py).
 Digits: 20 for order six, 30 for order seven (45 in the repository).  Inert imaginary parts are zero.
-    python make_appendix.py    -> ../paper/tables/t_coef.tex
+    python make_appendix.py    -> t_coef.tex in paths.TABLES
 """
 import json
 import os
@@ -11,7 +11,7 @@ import mpmath as mp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "verify"))
-from load import load_json  # noqa: E402
+from load import load_json, paths  # noqa: E402
 from rk_trees import Tableau, norm2  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -107,7 +107,7 @@ def main():
         L.append("\\end{align*}")
         L.append("}")
         L.append("")
-    out = os.path.join(ROOT, "paper", "tables", "t_coef.tex")
+    out = os.path.join(paths.TABLES, "t_coef.tex")
     open(out, "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
     print("written", out)
 

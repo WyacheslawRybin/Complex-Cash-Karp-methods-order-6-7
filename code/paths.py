@@ -11,6 +11,11 @@ DATA = os.path.join(ROOT, "data")
 INPUTS = os.path.join(ROOT, "inputs")
 REPO = os.path.isdir(INPUTS)
 TOP = os.path.abspath(os.path.join(ROOT, ".."))
+# generated tables and figures: paper/ in the repository, paper_v2/tex/ in the working folder
+TEX = os.path.join(ROOT, "paper") if REPO else os.path.join(ROOT, "paper_v2", "tex")
+TABLES = os.path.join(TEX, "tables")
+FIGS = os.path.join(TEX, "figs")
+MATLAB = os.path.join(ROOT, "matlab") if REPO else os.path.join(ROOT, "paper_v2", "matlab")
 _56 = os.path.join(TOP, "Paper order 5-6", "code")
 _78 = os.path.join(TOP, "Paper order 7-8")
 
@@ -26,7 +31,9 @@ _OLD = {
     "measured_78.json": os.path.join(_78, "data", "measured.json"),
     "front_E_CCK6.json": os.path.join(_56, "base", "data", "front_E.json"),
     "front_E_CCK7.json": os.path.join(_78, "data", "front_E_CCK7.json"),
-    "references.json": os.path.join(_56, "base", "data", "references.json"),
+    "Emin_87_76_5.log": os.path.join(_78, "data", "Emin_87_76_5.log"),
+    "measured_cck_front.json":os.path.join(_56, "base", "data", "measured_cck_front.json"),
+    "references.json":os.path.join(_56, "base", "data", "references.json"),
     "bruss2d_ref.json": os.path.join(_56, "r1", "data", "bruss2d_ref.json"),
     "l96_reference.json": os.path.join(_78, "data", "l96_reference.json"),
 }

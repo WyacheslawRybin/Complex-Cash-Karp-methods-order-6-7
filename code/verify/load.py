@@ -1,5 +1,5 @@
 """Load the tableaux with 45 digits (inputs of the earlier papers and data/tableaux_cck.json, see paths.py)
-and the printed coefficients of the appendix (paper/tables/t_coef.tex)."""
+and the printed coefficients of the appendix (t_coef.tex in paths.TABLES)."""
 import json
 import os
 import re
@@ -15,7 +15,7 @@ import paths  # noqa: E402
 
 ROOT = paths.ROOT
 TOP = paths.TOP
-TEX = os.path.join(ROOT, "paper", "tables", "t_coef.tex")
+TEX = os.path.join(paths.TABLES, "t_coef.tex")
 NEW = os.path.join(ROOT, "data", "tableaux_cck.json")      # tableaux computed in this paper
 
 

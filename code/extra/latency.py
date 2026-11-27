@@ -47,7 +47,8 @@ def main():
             else:
                 cc = min(c["1e-08"][k] for k in cck)
                 cr = min(c["1e-08"][k] for k in real)
-            r = {"ratio_kappa1": cc / cr}
+            # critical paths as (multiplications, additions)
+            r = {"ratio_kappa1": cc / cr, "DR": list(dr), "DC": list(dc)}
             for nu in (0.25, 1.0):
                 k = kappa_lat(dr, dc, s, m, nu)
                 r[f"kappa_lat_nu{nu:g}"] = k

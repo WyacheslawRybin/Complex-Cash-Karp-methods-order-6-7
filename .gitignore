@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 *.exe
 *.obj
+paper/
+*.tex
+*.bbl
+*.aux

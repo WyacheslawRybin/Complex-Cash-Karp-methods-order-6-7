@@ -5,7 +5,7 @@ Inputs (all produced in this folder, except the stored fixed-step runs of the ol
   data/tableaux_cck.json, data/verify/*.json (invariants, stability, ranks, cascades, adaptive runs, measured
   constants of CCK7-s(6)), data/est_ratio.json, data/kappa_cross*.json, data/large.json, data/bench_*.csv,
   the stored fixed-step runs of the reference methods (inputs/measured_56.json, inputs/measured_78.json).
-Outputs: paper/tables/t_*.tex and data/numbers.json.
+Outputs: tables t_*.tex (paths.TABLES: paper_v2/tex/tables, paper/tables in the repository) and data/numbers.json.
     python tables.py
 """
 import csv
@@ -25,7 +25,7 @@ from rk_trees import Tableau, norm2  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 DATA = os.path.join(ROOT, "data")
-TAB = os.path.join(ROOT, "paper", "tables")
+TAB = paths.TABLES
 mp.mp.dps = 40
 
 # internal key -> printed name
@@ -522,19 +522,20 @@ def t_latency():
     real pair at 1e-8 for kappa = 1 and kappa = kappa_lat (nu = 1/4 and 1)"""
     d = json.load(open(os.path.join(DATA, "latency.json")))
     lab = dict(PLAB, Lorenz5="Lorenz, $T=5$", BRUSS2D="BRUSS-2D")
-    L = ["\\begin{tabular}{lccccc@{\\qquad}ccccc}", "\\toprule",
-         "& \\multicolumn{5}{c}{order six, $s=6$, $m=1$} & \\multicolumn{5}{c}{order seven, $s=8$, $m=3$}\\\\",
-         "\\cmidrule(lr){2-6}\\cmidrule(lr){7-11}",
-         "& \\multicolumn{2}{c}{$\\kappa_{\\mathrm{lat}}$} & \\multicolumn{3}{c}{cost ratio} & "
+    L = ["\\begin{tabular}{lcccccc@{\\qquad}ccccc}", "\\toprule",
+         "& & \\multicolumn{5}{c}{order six, $s=6$, $m=1$} & \\multicolumn{5}{c}{order seven, $s=8$, $m=3$}\\\\",
+         "\\cmidrule(lr){3-7}\\cmidrule(lr){8-12}",
+         "& $D_R\\,/\\,D_C$ & \\multicolumn{2}{c}{$\\kappa_{\\mathrm{lat}}$} & \\multicolumn{3}{c}{cost ratio} & "
          "\\multicolumn{2}{c}{$\\kappa_{\\mathrm{lat}}$} & \\multicolumn{3}{c}{cost ratio}\\\\",
-         "problem & $\\nu=\\tfrac14$ & $\\nu=1$ & $\\kappa=1$ & $\\nu=\\tfrac14$ & $\\nu=1$ & "
+         "problem & $(n_m,n_a)$ & $\\nu=\\tfrac14$ & $\\nu=1$ & $\\kappa=1$ & $\\nu=\\tfrac14$ & $\\nu=1$ & "
          "$\\nu=\\tfrac14$ & $\\nu=1$ & $\\kappa=1$ & $\\nu=\\tfrac14$ & $\\nu=1$\\\\", "\\midrule"]
 
     def cell(x):
         return f"\\best{{${x:.2f}$}}" if x < 1 else f"${x:.2f}$"
 
     for prob in d["6"]:
-        row = [lab.get(prob, prob)]
+        p = d["6"][prob]
+        row = [lab.get(prob, prob), "$({},{})\\,/\\,({},{})$".format(*p["DR"], *p["DC"])]
         for o in ("6", "7"):
             r = d[o][prob]
             row += [f"${r['kappa_lat_nu0.25']:.2f}$", f"${r['kappa_lat_nu1']:.2f}$", cell(r["ratio_kappa1"]),
